@@ -481,7 +481,7 @@
     },
     "owl": {
         "title": "One-Way Latency (OWL) Measurements",
-        "description_short": "Example for setting up One-Way Latency (OWL) Measurements.",
+        "description_short": "Measure one-way latency between two VMs at PTP-capable sites, in both directions, with owl.",
         "description_long": "",
         "location": "./fabric_examples/complex_recipes/owl",
         "tags": ["fabric", "example"],

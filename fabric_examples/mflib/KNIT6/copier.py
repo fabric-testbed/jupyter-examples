@@ -24,11 +24,6 @@ KNIT6_notebooks = [
     "KNIT6_mfvis_graph_downloading",
     "KNIT6_mf_timestamp_with_mflib",
     "KNIT6_mf_timestamp_standalone",
-    "KNIT6_owl_mf", 
-    "KNIT6_owl-prep_PTPDocker_slice",
-    "KNIT6_owl_docker",
-    "KNIT6_owl_data_analysis",
-    "KNIT6_owl_data_analysis_docker",
     "KNIT6_clean_up"
     ]
 
