@@ -44,7 +44,7 @@ def create_experiment_directory( dst_dir, slice_name, notebooks=KNIT6_notebooks 
     copy_edit_notebook(src_dir, dst_dir, "KNIT6_common_imports.ipynb", slice_name)
 
     # copy dashboards 
-    dash_src = "../dashboard_examples"
+    dash_src = "../../mflib/dashboard_examples"
     dash_dst = os.path.join(dst_dir, "dashboard_examples")
     shutil.copytree(dash_src, dash_dst)
 
